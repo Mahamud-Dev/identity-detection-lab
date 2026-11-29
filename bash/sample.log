@@ -1,0 +1,7 @@
+2026-10-11 16:40:11,460 fail2ban.actions [5721]: NOTICE [sshd] Ban 192.168.1.10
+2026-10-11 16:41:05,123 fail2ban.actions [5721]: NOTICE [sshd] Ban 10.0.0.5
+2026-10-11 16:42:30,789 fail2ban.actions [5721]: NOTICE [sshd] Ban 192.168.1.10
+2026-10-11 16:43:15,456 fail2ban.actions [5721]: NOTICE [sshd] Ban 172.16.0.3
+2026-10-11 16:44:00,111 fail2ban.actions [5721]: NOTICE [sshd] Ban 10.0.0.5
+2026-10-11 16:45:22,333 fail2ban.actions [5721]: NOTICE [sshd] Ban 10.0.0.5
+
